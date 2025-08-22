@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- <meta http-equiv="refresh" content="1"> -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="./css/playdice.css">
+    <title>DICE</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="gameover">GAMEOVER</div>
+        <div id="paused">PAUSED</div>
+        <div id="game">
+
+
+            <img class="bg-img-one" src="./image/ei_1740752119286-removebg-preview.png" width="20%" height="12%" alt="">
+            <img class="bg-img-two" src="./image/ei_1740751862081-removebg-preview.png" width="20%" height="13%" alt="">
+
+            <h2 id="game-title">Dice Mania</h2>
+            <h5 id="time">00:00</h5>
+            <div>
+                <button id="pausegame" class="pause" onclick="pauseGame()">Pause</button>
+                <button id="start" class="startover" onclick="startCountdown()">Start</button>
+                <button id="resume" class="resume" onclick="resumeGame()" disabled>Resume</button>
+            </div>
+
+            <div class="board">
+                <div class="play1">Player 1 <span id="playerscore1">0</span>
+                    <br>
+                    <img id="dice-img1" src="image/dice1.png" alt="" width="100px">
+                </div>
+
+
+                <div class="play2">Player 2 <span id="playerscore2">0</span>
+                    <br>
+                    <img id="dice-img2" src="image/dice2.png" alt="" width="100px">
+                </div>
+
+            </div>
+
+            <div id="result">
+                WINS
+            </div>
+
+            <div>
+                <button id="rollbtn" class="roll" onclick="rollDice()">Roll Dice!</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="./js/playdice.js">
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow: hidden;
+} 
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 65, 119);
+    position: relative;
+}
+#game {
+    width: 80%;
+    min-height: 65vh;
+    border: 5px solid white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(0, 53, 96);
+}
+.bg-img-one {
+    position: absolute; 
+    left: 8%;
+}
+.bg-img-two {
+    position: absolute; 
+    right: 6%;
+}
+h2 {
+    background-color: white;
+    padding: 2%;
+    width: 30%;
+    text-align: center;
+    font-size: 120%;
+    border-radius: 10px;
+}
+h5 {
+    color: white;
+    margin-top: 0px;
+}
+.pause, .resume, .startover, .roll {
+    padding: 5px;
+    background-color: rgb(3, 37, 65);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.resume {
+    padding: 5px;
+    display: none;
+}
+#gameover {
+    background-color: rgb(0, 53, 96);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 20px;
+    width: 100vw;
+    position: absolute;
+    top: 0%;
+    text-align: center;
+    display: none;
+    animation: 1s pause ease-in;
+}
+#paused {
+    background-color: rgb(0, 53, 96);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 20px;
+    width: 100vw;
+    position: absolute;
+    top: 0%;
+    text-align: center;
+    display: none;
+    animation: 1s pause ease-in;
+}
+@keyframes pause {
+    0% {
+        transform: translateY(-200px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+@keyframes resume {
+    0% {
+        transform: translateY(0)
+    }
+    100% {
+        transform: translateY(-200px)
+    }
+}
+#rollbtn {
+    width: 100px;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.board {
+    background-color: brown;
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.gametime {
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+.play1, .play2 {
+    padding: 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 15px;
+    
+}
+#playerscore1, #playerscore2 {
+    background-color: white;
+    padding: 5px;
+    color: brown;
+
+}
+#result {
+    display: none;
+    color: white;
+    font-weight: bold;
+    margin-top: -20px;
+}
